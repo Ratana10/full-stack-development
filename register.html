@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      box-sizing: border-box;
+    }
+    body{
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+   
+      background-color: #0E2148;
+    }
+    .container{
+      background-color: white;
+      padding: 40px 30px;
+      border-radius: 18px;
+      width: 400px;
+      text-align: center;
+    }
+    .container img{
+      width: 100px;
+      height: 100px;
+      padding: 8px;
+    }
+    .container h3{
+      color: #0E2148;
+      font-size: 18px;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+    .container p{
+      color: #666;
+      font-size: 16px;
+      margin-bottom: 24px;
+    }
+    .input-container{
+      display: flex;
+      gap: 10px;
+    }
+
+    .input-group{
+      text-align: left;
+      margin-bottom: 18px;
+    }
+    .input-group label{
+      display: block;
+      font-size: 12px;
+      color: #0E2148;
+      margin-bottom: 6px;
+    }
+    .input-group input{
+      width: 100%;
+      padding: 10px 12px;
+      border:  1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+      background-color: #fafafa;
+      transition: 0.3;
+    }
+    .input-group input:focus{
+      border-color: #0E2148;
+      box-shadow: 0 0 6px #396fdc;
+      outline: none;
+    }
+    .btn{
+      margin-top: 8px;
+      padding: 14px 16px;
+      background-color: #0E2148;
+      color: white;
+      border: none;
+      width: 100%;
+      border-radius: 6px;
+      transition: 0.3;
+
+    }
+
+    .btn:hover{
+      cursor: pointer;
+      box-shadow: 0 0 6px #396fdc;
+
+    }
+
+    .already{
+      margin-top: 20px;
+      font-size: 12px;
+    }
+    .already a{
+      text-decoration: none;
+    }
+    .already a:hover{
+      text-decoration: underline;
+      color: #396fdc;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="User Icon">
+    <h3>Register</h3>
+    <p>Enter your information detail</p>
+
+    <div class="input-container">
+      <div class="input-group">
+        <label for="">First Name</label>
+        <input type="text" placeholder="Enter first name">
+      </div>
+
+      <div  class="input-group">
+        <label for="">Last Name</label>
+        <input type="text" placeholder="Enter last name">
+      </div>
+    </div>
+    <div class="input-group">
+      <label for="">Username</label>
+      <input type="text" placeholder="Enter username">
+    </div>
+
+    <div  class="input-group">
+      <label for="">Password</label>
+      <input type="text" placeholder="Enter password">
+    </div>
+
+    <button class="btn">Register</button>
+    <div class="already">
+      Already have an account? <a href="./index.html">Login</a>
+    </div>
+  </div>
+</body>
+</html>
